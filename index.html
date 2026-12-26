@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070a">
+<meta name="description" content="苦力怕·史密森的个人主页 - Bilibili、YouTube、TikTok 视频入口">
+<title>苦力怕·史密森的个人主页</title>
+<link rel="icon" href="pic/头像.ico" type="image/x-icon">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<header class="topbar">
+    <div class="topbar__inner">
+        <a class="topbar__brand" id="brand" href="?lang=zh-CN" title="苦力怕·史密森">
+            <img class="topbar__avatar" id="avatar" src="pic/头像.ico" alt="苦力怕·史密森的头像">
+            <span class="topbar__name" id="brandName">苦力怕·史密森</span>
+        </a>
+        <div class="creeper" aria-hidden="true"></div>
+    </div>
+</header>
+
+<main class="page" id="main"></main>
+
+<nav class="langs" id="langs" aria-label="语言 / Language"></nav>
+
+<button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false"
+        aria-label="切换主题：苦力怕绿 / 末影人紫" title="切换主题：苦力怕绿 / 末影人紫">
+    <span class="theme-toggle__icon" aria-hidden="true">🎨</span>
+    <span class="theme-toggle__label" id="themeLabel">主题</span>
+</button>
+
+<script>
+var DATA = {"langs":["简体中文","繁體中文","English","日本語","한국어","Español","Français","Deutsch","Português","Русский"],"ui":{"zh-CN":{"code":"zh-CN","htmlLang":"zh-CN","title":"苦力怕·史密森的个人主页","brandTitle":"苦力怕·史密森","brandName":"苦力怕·史密森","avatarAlt":"苦力怕·史密森的头像","avatarAlert":"关注一下吧！訂閱一下吧！Go ahead and subscribe!","hero":"<h2>只在<u>bilibili、YouTube、TikTok<\/u>发布视频，其他都是假的！<\/h2>","cta":["关注一下吧！","訂閱一下吧！","Go ahead and subscribe!"],"platforms":[{"href":"https://space.bilibili.com/3493269547780864?spm_id_from=333.1007.0.0","text":"点击进入bilibili主页"},{"href":"https://www.YouTube.com/@wssbgft","text":"点击进入YouTube主页"},{"href":"https://www.TikTok.com/@wssbgft","text":"点击进入TikTok主页"}],"sectionTitle":"发布的视频","sectionSub":"点击图片或题目观看视频","langNavLabel":"语言 / Language","themeAria":"切换主题：苦力怕绿 / 末影人紫","themeTitle":"切换主题：苦力怕绿 / 末影人紫","themeLabel":"主题","watchOnline":"在线看视频","backTitle":"返回主网页","backText":"返回主网页","vid15Title":"视频入口","vid15Sub":"点击下面的按钮，打开对应的视频页面","vid15Platforms":[{"href":"https://www.bilibili.com/video/BV1xanG6aEtd/?share_source=copy_web&vd_source=b4fa8c4dab9a5b8db33c2708144d98c3","text":"点击观看bilibili视频"},{"href":"https://youtu.be/0LSyVM22t7s","text":"点击观看YouTube视频"},{"href":"https://www.tiktok.com/@wssbgft/video/7699661093211360534?is_from_webapp=1&sender_device=pc&web_id=7699655670577448456","text":"点击观看TikTok视频"}]},"zh-Hant":{"code":"zh-Hant","htmlLang":"zh-Hant","title":"苦力怕·史密森的個人主頁","brandTitle":"苦力怕·史密森","brandName":"苦力怕·史密森","avatarAlt":"苦力怕·史密森的頭像","avatarAlert":"關注一下吧！訂閱一下吧！Go ahead and subscribe!","hero":"<h2>只在<u>bilibili、YouTube、TikTok<\/u>發布影片，其他都是假的！<\/h2>","cta":["關注一下吧！","訂閱一下吧！","Go ahead and subscribe!"],"platforms":[{"href":"https://space.bilibili.com/3493269547780864?spm_id_from=333.1007.0.0","text":"點擊進入bilibili主頁"},{"href":"https://www.YouTube.com/@wssbgft","text":"點擊進入YouTube主頁"},{"href":"https://www.TikTok.com/@wssbgft","text":"點擊進入TikTok主頁"}],"sectionTitle":"發布的影片","sectionSub":"點擊圖片或題目觀看影片","langNavLabel":"語言 / Language","themeAria":"切換主題：苦力怕綠 / 終界使者紫","themeTitle":"切換主題：苦力怕綠 / 終界使者紫","themeLabel":"主題","watchOnline":"線上觀看影片","backTitle":"返回主網頁","backText":"返回主網頁","vid15Title":"影片入口","vid15Sub":"點擊下方的按鈕，打開對應的影片頁面","vid15Platforms":[{"href":"https://www.bilibili.com/video/BV1xanG6aEtd/?share_source=copy_web&vd_source=b4fa8c4dab9a5b8db33c2708144d98c3","text":"點擊觀看bilibili影片"},{"href":"https://youtu.be/0LSyVM22t7s","text":"點擊觀看YouTube影片"},{"href":"https://www.tiktok.com/@wssbgft/video/7699661093211360534?is_from_webapp=1&sender_device=pc&web_id=7699655670577448456","text":"點擊觀看TikTok影片"}]},"en":{"code":"en","htmlLang":"en","title":"Creeper Smiser — Personal Homepage","brandTitle":"Creeper Smiser","brandName":"Creeper Smiser","avatarAlt":"Creeper Smiser avatar","avatarAlert":"Follow me! Subscribe now! Go ahead and subscribe!","hero":"<h2>I only post videos on <u>Bilibili, YouTube, TikTok<\/u> — everything else is fake!<\/h2>","cta":["Follow me!","Subscribe now!","Go ahead and subscribe!"],"platforms":[{"href":"https://space.bilibili.com/3493269547780864?spm_id_from=333.1007.0.0","text":"Open the Bilibili channel"},{"href":"https://www.YouTube.com/@wssbgft","text":"Open the YouTube channel"},{"href":"https://www.TikTok.com/@wssbgft","text":"Open the TikTok channel"}],"sectionTitle":"Published Videos","sectionSub":"Click the picture or the title to watch the video","langNavLabel":"Language","themeAria":"Switch theme: Creeper Green / Enderman Purple","themeTitle":"Switch theme: Creeper Green / Enderman Purple","themeLabel":"Theme","watchOnline":"Watch online","backTitle":"Back to the main page","backText":"Back to the main page","vid15Title":"Watch the video","vid15Sub":"Click the buttons below to open the matching video page","vid15Platforms":[{"href":"https://www.bilibili.com/video/BV1xanG6aEtd/?share_source=copy_web&vd_source=b4fa8c4dab9a5b8db33c2708144d98c3","text":"Watch the Bilibili video"},{"href":"https://youtu.be/0LSyVM22t7s","text":"Watch the YouTube video"},{"href":"https://www.tiktok.com/@wssbgft/video/7699661093211360534?is_from_webapp=1&sender_device=pc&web_id=7699655670577448456","text":"Watch the TikTok video"}]},"ja":{"code":"ja","htmlLang":"ja","title":"Creeper Smiser 個人ホームページ","brandTitle":"Creeper Smiser","brandName":"Creeper Smiser","avatarAlt":"Creeper Smiserのアイコン","avatarAlert":"フォローしてね！チャンネル登録してね！Go ahead and subscribe!","hero":"<h2>動画は<u>bilibili、YouTube、TikTok<\/u>でのみ公開中。それ以外はすべて偽物です！<\/h2>","cta":["フォローしてね！","チャンネル登録してね！","Go ahead and subscribe!"],"platforms":[{"href":"https://space.bilibili.com/3493269547780864?spm_id_from=333.1007.0.0","text":"bilibiliのチャンネルへ"},{"href":"https://www.YouTube.com/@wssbgft","text":"YouTubeのチャンネルへ"},{"href":"https://www.TikTok.com/@wssbgft","text":"TikTokのチャンネルへ"}],"sectionTitle":"公開した動画","sectionSub":"画像かタイトルをクリックすると動画を見られます","langNavLabel":"言語 / Language","themeAria":"テーマを切り替える：クリーパーグリーン / エンダーマンパープル","themeTitle":"テーマを切り替える：クリーパーグリーン / エンダーマンパープル","themeLabel":"テーマ","watchOnline":"オンラインで視聴する","backTitle":"メインページに戻る","backText":"メインページに戻る","vid15Title":"動画を見る","vid15Sub":"下のボタンをクリックすると、それぞれの動画ページを開けます","vid15Platforms":[{"href":"https://www.bilibili.com/video/BV1xanG6aEtd/?share_source=copy_web&vd_source=b4fa8c4dab9a5b8db33c2708144d98c3","text":"bilibiliの動画を見る"},{"href":"https://youtu.be/0LSyVM22t7s","text":"YouTubeの動画を見る"},{"href":"https://www.tiktok.com/@wssbgft/video/7699661093211360534?is_from_webapp=1&sender_device=pc&web_id=7699655670577448456","text":"TikTokの動画を見る"}]},"ko":{"code":"ko","htmlLang":"ko","title":"Creeper Smiser 개인 홈페이지","brandTitle":"Creeper Smiser","brandName":"Creeper Smiser","avatarAlt":"Creeper Smiser 프로필 이미지","avatarAlert":"팔로우해 주세요! 구독해 주세요! Go ahead and subscribe!","hero":"<h2>영상은 <u>bilibili, YouTube, TikTok<\/u>에서만 올립니다. 나머지는 모두 가짜입니다!<\/h2>","cta":["팔로우해 주세요!","구독해 주세요!","Go ahead and subscribe!"],"platforms":[{"href":"https://space.bilibili.com/3493269547780864?spm_id_from=333.1007.0.0","text":"bilibili 채널로 이동"},{"href":"https://www.YouTube.com/@wssbgft","text":"YouTube 채널로 이동"},{"href":"https://www.TikTok.com/@wssbgft","text":"TikTok 채널로 이동"}],"sectionTitle":"올린 영상","sectionSub":"이미지나 제목을 누르면 영상을 볼 수 있어요","langNavLabel":"언어 / Language","themeAria":"테마 전환: 크리퍼 그린 / 엔더맨 퍼플","themeTitle":"테마 전환: 크리퍼 그린 / 엔더맨 퍼플","themeLabel":"테마","watchOnline":"온라인으로 시청하기","backTitle":"메인 페이지로 돌아가기","backText":"메인 페이지로 돌아가기","vid15Title":"영상 보기","vid15Sub":"아래 버튼을 누르면 해당 영상 페이지가 열립니다","vid15Platforms":[{"href":"https://www.bilibili.com/video/BV1xanG6aEtd/?share_source=copy_web&vd_source=b4fa8c4dab9a5b8db33c2708144d98c3","text":"bilibili 영상 보기"},{"href":"https://youtu.be/0LSyVM22t7s","text":"YouTube 영상 보기"},{"href":"https://www.tiktok.com/@wssbgft/video/7699661093211360534?is_from_webapp=1&sender_device=pc&web_id=7699655670577448456","text":"TikTok 영상 보기"}]},"es":{"code":"es","htmlLang":"es","title":"Creeper Smiser — Página personal","brandTitle":"Creeper Smiser","brandName":"Creeper Smiser","avatarAlt":"Avatar de Creeper Smiser","avatarAlert":"¡Sígueme! ¡Suscríbete! ¡Anímate a suscribirte!","hero":"<h2>Solo publico vídeos en <u>Bilibili, YouTube y TikTok<\/u> — ¡todo lo demás es falso!<\/h2>","cta":["¡Sígueme!","¡Suscríbete!","Go ahead and subscribe!"],"platforms":[{"href":"https://space.bilibili.com/3493269547780864?spm_id_from=333.1007.0.0","text":"Ir al canal de Bilibili"},{"href":"https://www.YouTube.com/@wssbgft","text":"Ir al canal de YouTube"},{"href":"https://www.TikTok.com/@wssbgft","text":"Ir al canal de TikTok"}],"sectionTitle":"Vídeos publicados","sectionSub":"Haz clic en la imagen o en el título para ver el vídeo","langNavLabel":"Idioma / Language","themeAria":"Cambiar tema: verde Creeper / morado Enderman","themeTitle":"Cambiar tema: verde Creeper / morado Enderman","themeLabel":"Tema","watchOnline":"Ver en línea","backTitle":"Volver a la página principal","backText":"Volver a la página principal","vid15Title":"Ver el vídeo","vid15Sub":"Haz clic en los botones de abajo para abrir el vídeo correspondiente","vid15Platforms":[{"href":"https://www.bilibili.com/video/BV1xanG6aEtd/?share_source=copy_web&vd_source=b4fa8c4dab9a5b8db33c2708144d98c3","text":"Ver el vídeo de Bilibili"},{"href":"https://youtu.be/0LSyVM22t7s","text":"Ver el vídeo de YouTube"},{"href":"https://www.tiktok.com/@wssbgft/video/7699661093211360534?is_from_webapp=1&sender_device=pc&web_id=7699655670577448456","text":"Ver el vídeo de TikTok"}]},"fr":{"code":"fr","htmlLang":"fr","title":"Creeper Smiser — Page personnelle","brandTitle":"Creeper Smiser","brandName":"Creeper Smiser","avatarAlt":"Avatar du Dossier du Creeper","avatarAlert":"Suivez-moi ! Abonnez-vous ! N'hésitez pas à vous abonner !","hero":"<h2>Je ne publie mes vidéos que sur <u>Bilibili, YouTube et TikTok<\/u> — tout le reste est faux !<\/h2>","cta":["Suivez-moi !","Abonnez-vous !","Go ahead and subscribe!"],"platforms":[{"href":"https://space.bilibili.com/3493269547780864?spm_id_from=333.1007.0.0","text":"Aller sur la chaîne Bilibili"},{"href":"https://www.YouTube.com/@wssbgft","text":"Aller sur la chaîne YouTube"},{"href":"https://www.TikTok.com/@wssbgft","text":"Aller sur la chaîne TikTok"}],"sectionTitle":"Vidéos publiées","sectionSub":"Clique sur l'image ou le titre pour regarder la vidéo","langNavLabel":"Langue / Language","themeAria":"Changer de thème : vert Creeper / violet Enderman","themeTitle":"Changer de thème : vert Creeper / violet Enderman","themeLabel":"Thème","watchOnline":"Regarder en ligne","backTitle":"Retour à la page d'accueil","backText":"Retour à la page d'accueil","vid15Title":"Regarder la vidéo","vid15Sub":"Clique sur les boutons ci-dessous pour ouvrir la page de la vidéo correspondante","vid15Platforms":[{"href":"https://www.bilibili.com/video/BV1xanG6aEtd/?share_source=copy_web&vd_source=b4fa8c4dab9a5b8db33c2708144d98c3","text":"Regarder la vidéo Bilibili"},{"href":"https://youtu.be/0LSyVM22t7s","text":"Regarder la vidéo YouTube"},{"href":"https://www.tiktok.com/@wssbgft/video/7699661093211360534?is_from_webapp=1&sender_device=pc&web_id=7699655670577448456","text":"Regarder la vidéo TikTok"}]},"de":{"code":"de","htmlLang":"de","title":"Creeper Smiser — Persönliche Startseite","brandTitle":"Creeper Smiser","brandName":"Creeper Smiser","avatarAlt":"Avatar von Creeper Smiser","avatarAlert":"Folge mir! Abonniere jetzt! Nur zu, abonniere!","hero":"<h2>Ich veröffentliche Videos nur auf <u>Bilibili, YouTube und TikTok<\/u> – alles andere ist gefälscht!<\/h2>","cta":["Folge mir!","Abonniere jetzt!","Go ahead and subscribe!"],"platforms":[{"href":"https://space.bilibili.com/3493269547780864?spm_id_from=333.1007.0.0","text":"Zum Bilibili-Kanal"},{"href":"https://www.YouTube.com/@wssbgft","text":"Zum YouTube-Kanal"},{"href":"https://www.TikTok.com/@wssbgft","text":"Zum TikTok-Kanal"}],"sectionTitle":"Veröffentlichte Videos","sectionSub":"Klicke auf Bild oder Titel, um das Video anzusehen","langNavLabel":"Sprache / Language","themeAria":"Thema wechseln: Creeper-Grün / Enderman-Lila","themeTitle":"Thema wechseln: Creeper-Grün / Enderman-Lila","themeLabel":"Thema","watchOnline":"Online ansehen","backTitle":"Zurück zur Hauptseite","backText":"Zurück zur Hauptseite","vid15Title":"Video ansehen","vid15Sub":"Klicke auf die Buttons unten, um die jeweilige Videoseite zu öffnen","vid15Platforms":[{"href":"https://www.bilibili.com/video/BV1xanG6aEtd/?share_source=copy_web&vd_source=b4fa8c4dab9a5b8db33c2708144d98c3","text":"Bilibili-Video ansehen"},{"href":"https://youtu.be/0LSyVM22t7s","text":"YouTube-Video ansehen"},{"href":"https://www.tiktok.com/@wssbgft/video/7699661093211360534?is_from_webapp=1&sender_device=pc&web_id=7699655670577448456","text":"TikTok-Video ansehen"}]},"pt":{"code":"pt","htmlLang":"pt-BR","title":"Creeper Smiser — Página pessoal","brandTitle":"Creeper Smiser","brandName":"Creeper Smiser","avatarAlt":"Avatar de Creeper Smiser","avatarAlert":"Me segue! Se inscreve agora! Vai lá, se inscreve!","hero":"<h2>Só publico vídeos no <u>Bilibili, YouTube e TikTok<\/u> — todo o resto é falso!<\/h2>","cta":["Me segue!","Se inscreve!","Go ahead and subscribe!"],"platforms":[{"href":"https://space.bilibili.com/3493269547780864?spm_id_from=333.1007.0.0","text":"Ir para o canal do Bilibili"},{"href":"https://www.YouTube.com/@wssbgft","text":"Ir para o canal do YouTube"},{"href":"https://www.TikTok.com/@wssbgft","text":"Ir para o canal do TikTok"}],"sectionTitle":"Vídeos publicados","sectionSub":"Clique na imagem ou no título para assistir ao vídeo","langNavLabel":"Idioma / Language","themeAria":"Alternar tema: verde Creeper / roxo Enderman","themeTitle":"Alternar tema: verde Creeper / roxo Enderman","themeLabel":"Tema","watchOnline":"Assistir online","backTitle":"Voltar à página principal","backText":"Voltar à página principal","vid15Title":"Assistir ao vídeo","vid15Sub":"Clique nos botões abaixo para abrir a página do vídeo correspondente","vid15Platforms":[{"href":"https://www.bilibili.com/video/BV1xanG6aEtd/?share_source=copy_web&vd_source=b4fa8c4dab9a5b8db33c2708144d98c3","text":"Assistir ao vídeo do Bilibili"},{"href":"https://youtu.be/0LSyVM22t7s","text":"Assistir ao vídeo do YouTube"},{"href":"https://www.tiktok.com/@wssbgft/video/7699661093211360534?is_from_webapp=1&sender_device=pc&web_id=7699655670577448456","text":"Assistir ao vídeo do TikTok"}]},"ru":{"code":"ru","htmlLang":"ru","title":"Creeper Smiser — личная страница","brandTitle":"Creeper Smiser","brandName":"Creeper Smiser","avatarAlt":"Аватар «Creeper Smiser»","avatarAlert":"Подпишись! Подпишись на канал! Давай, подписывайся!","hero":"<h2>Видео выходят только на <u>bilibili, YouTube и TikTok<\/u> — всё остальное подделка!<\/h2>","cta":["Подпишись!","Подпишись на канал!","Go ahead and subscribe!"],"platforms":[{"href":"https://space.bilibili.com/3493269547780864?spm_id_from=333.1007.0.0","text":"Перейти на канал bilibili"},{"href":"https://www.YouTube.com/@wssbgft","text":"Перейти на канал YouTube"},{"href":"https://www.TikTok.com/@wssbgft","text":"Перейти на канал TikTok"}],"sectionTitle":"Опубликованные видео","sectionSub":"Нажмите на картинку или заголовок, чтобы посмотреть видео","langNavLabel":"Язык / Language","themeAria":"Переключить тему: зелёная крипер / фиолетовая эндермен","themeTitle":"Переключить тему: зелёная крипер / фиолетовая эндермен","themeLabel":"Тема","watchOnline":"Смотреть онлайн","backTitle":"Вернуться на главную страницу","backText":"Вернуться на главную страницу","vid15Title":"Смотреть видео","vid15Sub":"Нажмите на кнопки ниже, чтобы открыть страницу нужного видео","vid15Platforms":[{"href":"https://www.bilibili.com/video/BV1xanG6aEtd/?share_source=copy_web&vd_source=b4fa8c4dab9a5b8db33c2708144d98c3","text":"Смотреть видео на bilibili"},{"href":"https://youtu.be/0LSyVM22t7s","text":"Смотреть видео на YouTube"},{"href":"https://www.tiktok.com/@wssbgft/video/7699661093211360534?is_from_webapp=1&sender_device=pc&web_id=7699655670577448456","text":"Смотреть видео на TikTok"}]}},"videos":[{"id":"16","kind":"wed-vid","title":"《pcl的几个替代品分享》","date":"2026-10-23 15:23:51","place":"bilibili","link":"https://www.bilibili.com/video/BV1MZnb6UEjS?vd_source=b4fa8c4dab9a5b8db33c2708144d98c3","thumb":"pic/16.png","titles":{"zh-CN":"《pcl的几个替代品分享》","zh-Hant":"《pcl的幾個替代品分享》","en":"Sharing a Few Alternatives to pcl","ja":"《pclの代替ツールをいくつか紹介》","ko":"《pcl 대체 프로그램 몇 가지 공유》","es":"《Compartiendo algunas alternativas a pcl》","fr":"《Je partage quelques alternatives à pcl》","de":"《Ich stelle ein paar Alternativen zu pcl vor》","pt":"《Compartilhando algumas alternativas ao pcl》","ru":"《Делюсь несколькими альтернативами pcl》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1MZnb6UEjS&page=1"},{"id":"15","kind":"vid","title":"《［Minecraft］这是我在YouTube和tiktok的第一个视频》","date":"2026-10-18 17:18:48","place":"bilibili、YouTube、TikTok","link":"vid\\15\\15.html","thumb":"pic/15.png","titles":{"zh-CN":"《［Minecraft］这是我在YouTube和tiktok的第一个视频》","zh-Hant":"《［Minecraft］這是我在YouTube和tiktok的第一支影片》","en":"[Minecraft] My first video on YouTube and TikTok","ja":"《【マインクラフト】YouTubeとTikTokで初めての動画》","ko":"《[마인크래프트] YouTube와 TikTok에 올린 첫 번째 영상》","es":"《[Minecraft] Mi primer vídeo en YouTube y TikTok》","fr":"《[Minecraft] Ma première vidéo sur YouTube et TikTok》","de":"《[Minecraft] Mein erstes Video auf YouTube und TikTok》","pt":"《[Minecraft] Meu primeiro vídeo no YouTube e TikTok》","ru":"《[Minecraft] Моё первое видео на YouTube и TikTok》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1xanG6aEtd&page=1"},{"id":"1","kind":"wed-vid","title":"《玩深海刮刮乐demo》","date":"2026-08-31 15:26:26","place":"bilibili","link":"https://www.bilibili.com/video/BV1FQtt6JEPb/?spm_id_from=333.1387.homepage.video_card.click&vd_source=b63acb4e676d1904d064dccc8fcae8de","thumb":"pic/1.png","titles":{"zh-CN":"《玩深海刮刮乐demo》","zh-Hant":"《玩深海刮刮樂demo》","en":"Playing the Deep Sea Scratch-Off Demo","ja":"《深海スクラッチカードの体験版をプレイ》","ko":"《심해 스크래치 카드 데모 플레이》","es":"《Jugando a la demo del rasca y gana del mar profundo》","fr":"《Je joue à la démo du gratte-gratte des grands fonds》","de":"《Ich spiele die Tiefsee-Rubbellos-Demo》","pt":"《Jogando a demo do raspadinha do mar profundo》","ru":"《Играю в демо «Скретч-карта из глубин»》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1FQtt6JEPb&page=1"},{"id":"2","kind":"wed-vid","title":"《做压缩木剑（第三期）》","date":"2026-08-27 14:55:45","place":"bilibili","link":"https://www.bilibili.com/video/BV1CwhA64E9D/?spm_id_from=333.1387.list.card_archive.click","thumb":"pic/2.png","titles":{"zh-CN":"《做压缩木剑（第三期）》","zh-Hant":"《做壓縮木劍（第三期）》","en":"Making a Compressed Wooden Sword (Part 3)","ja":"《圧縮木の剣を作る（第3弾）》","ko":"《압축 나무 검 만들기 (3편)》","es":"《Fabricando una espada de madera comprimida (Parte 3)》","fr":"《Fabriquer une épée en bois compressé (partie 3)》","de":"《Ein komprimiertes Holzschwert bauen (Teil 3)》","pt":"《Fazendo uma espada de madeira comprimida (Parte 3)》","ru":"《Делаю сжатый деревянный меч (часть 3)》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1CwhA64E9D&page=1"},{"id":"3","kind":"wed-vid","title":"《做压缩木剑（第二期）》","date":"2026-08-18 10:24:53","place":"bilibili","link":"https://www.bilibili.com/video/BV1iDbr6nEKT/?spm_id_from=333.1387.list.card_archive.click","thumb":"pic/3.png","titles":{"zh-CN":"《做压缩木剑（第二期）》","zh-Hant":"《做壓縮木劍（第二期）》","en":"Making a Compressed Wooden Sword (Part 2)","ja":"《圧縮木の剣を作る（第2弾）》","ko":"《압축 나무 검 만들기 (2편)》","es":"《Fabricando una espada de madera comprimida (Parte 2)》","fr":"《Fabriquer une épée en bois compressé (partie 2)》","de":"《Ein komprimiertes Holzschwert bauen (Teil 2)》","pt":"《Fazendo uma espada de madeira comprimida (Parte 2)》","ru":"《Делаю сжатый деревянный меч (часть 2)》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1iDbr6nEKT&page=1"},{"id":"4","kind":"wed-vid","title":"《做压缩木剑（第一期）》","date":"2026-08-17 12:48:08","place":"bilibili","link":"https://www.bilibili.com/video/BV1mgbY61E8q?spm_id_from=333.788.videopod.sections&vd_source=b63acb4e676d1904d064dccc8fcae8de","thumb":"pic/4.png","titles":{"zh-CN":"《做压缩木剑（第一期）》","zh-Hant":"《做壓縮木劍（第一期）》","en":"Making a Compressed Wooden Sword (Part 1)","ja":"《圧縮木の剣を作る（第1弾）》","ko":"《압축 나무 검 만들기 (1편)》","es":"《Fabricando una espada de madera comprimida (Parte 1)》","fr":"《Fabriquer une épée en bois compressé (partie 1)》","de":"《Ein komprimiertes Holzschwert bauen (Teil 1)》","pt":"《Fazendo uma espada de madeira comprimida (Parte 1)》","ru":"《Делаю сжатый деревянный меч (часть 1)》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1mgbY61E8q&page=1"},{"id":"5","kind":"wed-vid","title":"《玩Among Us》","date":"2026-08-08 09:05:07","place":"bilibili","link":"https://www.bilibili.com/video/BV1SKuu6aE3w/?spm_id_from=333.1387.list.card_archive.click","thumb":"pic/5.png","titles":{"zh-CN":"《玩Among Us》","zh-Hant":"《玩Among Us》","en":"Playing Among Us","ja":"《Among Usをプレイ》","ko":"《Among Us 플레이》","es":"《Jugando a Among Us》","fr":"《Je joue à Among Us》","de":"《Among Us spielen》","pt":"《Jogando Among Us》","ru":"《Играю в Among Us》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1SKuu6aE3w&page=1"},{"id":"6","kind":"wed-vid","title":"《玩小小城建》","date":"2026-08-06 20:46:08","place":"bilibili","link":"https://www.bilibili.com/video/BV1U3up6iESN/?spm_id_from=333.1387.list.card_archive.click","thumb":"pic/6.png","titles":{"zh-CN":"《玩小小城建》","zh-Hant":"《玩小小城建》","en":"Playing Tiny City Builder","ja":"《ちっちゃな街づくりをプレイ》","ko":"《작은 도시 만들기 플레이》","es":"《Jugando a Tiny City Builder》","fr":"《Je joue à Tiny City Builder》","de":"《Tiny City Builder spielen》","pt":"《Jogando Tiny City Builder》","ru":"《Играю в Tiny City Builder》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1U3up6iESN&page=1"},{"id":"7","kind":"wed-vid","title":"《玩Pight》","date":"2026-08-04 17:37:04","place":"bilibili","link":"https://www.bilibili.com/video/BV1epuc6UE76/?spm_id_from=333.1387.list.card_archive.click","thumb":"pic/7.png","titles":{"zh-CN":"《玩Pight》","zh-Hant":"《玩Pight》","en":"Playing Pight","ja":"《Pightをプレイ》","ko":"《Pight 플레이》","es":"《Jugando a Pight》","fr":"《Je joue à Pight》","de":"《Pight spielen》","pt":"《Jogando Pight》","ru":"《Играю в Pight》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1epuc6UE76&page=1"},{"id":"8","kind":"wed-vid","title":"《蛋仔派对精彩时刻》","date":"2026-07-03 18:50:54","place":"bilibili","link":"https://www.bilibili.com/video/BV1YeT46EEkF/?spm_id_from=333.1387.list.card_archive.click","thumb":"pic/8.png","titles":{"zh-CN":"《蛋仔派对精彩时刻》","zh-Hant":"《蛋仔派對精彩時刻》","en":"Eggy Party Highlights","ja":"《エッグパーティーの名場面》","ko":"《에그 파티 명장면》","es":"《Momentazos de Eggy Party》","fr":"《Les meilleurs moments d'Eggy Party》","de":"《Eggy Party – die besten Momente》","pt":"《Melhores momentos de Eggy Party》","ru":"《Лучшие моменты Eggy Party》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1YeT46EEkF&page=1"},{"id":"9","kind":"wed-vid","title":"《看我超级搭路（可以认真看完吗，我都搭到高度限制了）》","date":"2026-06-21 13:23:50","place":"bilibili","link":"https://www.bilibili.com/video/BV1Y4jx6BEQ6/?spm_id_from=333.1387.list.card_archive.click","thumb":"pic/9.png","titles":{"zh-CN":"《看我超级搭路（可以认真看完吗，我都搭到高度限制了）》","zh-Hant":"《看我超級搭路（可以認真看完嗎，我都搭到高度限制了）》","en":"Watch Me Mega-Bridge (Can You Watch It All? I Hit the Height Limit)","ja":"《見て！超ロングブリッジ（最後まで見られる？高さ制限まで積んだよ）》","ko":"《내 슈퍼 브릿지 봐줘 (끝까지 볼 수 있나? 높이 제한까지 쌓았어)》","es":"《¡Mira mi mega-puente! (¿Puedes verlo entero? Llegué al límite de altura)》","fr":"《Regardez mon méga-pont ! (Tu tiendras jusqu'au bout ? J'ai atteint la limite de hauteur)》","de":"《Schau dir meine Mega-Brücke an! (Schaffst du es bis zum Ende? Ich habe das Höhenlimit erreicht)》","pt":"《Olha a minha mega-ponte! (Consegue assistir até o fim? Cheguei no limite de altura)》","ru":"《Смотрите, какой я построил мост! (Досмотрите до конца? Я дошёл до лимита высоты)》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1Y4jx6BEQ6&page=1"},{"id":"10","kind":"wed-vid","title":"《【我的世界】这把全靠队友》","date":"2026-05-31 08:17:48","place":"bilibili","link":"https://www.bilibili.com/video/BV1XxVj6iED8/?spm_id_from=333.1387.list.card_archive.click","thumb":"pic/10.png","titles":{"zh-CN":"《【我的世界】这把全靠队友》","zh-Hant":"《【我的世界】這把全靠隊友》","en":"[Minecraft] This Round Rode on My Teammates","ja":"《【マインクラフト】今回は完全に味方頼み》","ko":"《[마인크래프트] 이번 판은 전부 팀원 덕분》","es":"《[Minecraft] Esta partida fue gracias a mis compañeros》","fr":"《[Minecraft] Cette partie, c'était grâce aux coéquipiers》","de":"《[Minecraft] Diese Runde lief ganz auf meine Teamkollegen》","pt":"《[Minecraft] Essa partida foi toda graças aos companheiros》","ru":"《[Minecraft] В этот раз всё вытянули напарники》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1XxVj6iED8&page=1"},{"id":"11","kind":"wed-vid","title":"《[我的世界]色盲派对是给色盲玩的派对，可惜我不是色盲！》","date":"2026-05-24 19:26:29","place":"bilibili","link":"https://www.bilibili.com/video/BV1yrGJ6FE59/?spm_id_from=333.1387.list.card_archive.click","thumb":"pic/11.png","titles":{"zh-CN":"《[我的世界]色盲派对是给色盲玩的派对，可惜我不是色盲！》","zh-Hant":"《[我的世界]色盲派對是給色盲玩的派對，可惜我不是色盲！》","en":"[Minecraft] Color Blind Party Is Made for Color Blind People — Too Bad I'm Not Color Blind!","ja":"《[マインクラフト]色覚パーティーは色覚異常の人のためのパーティー、残念ながら僕は色覚異常じゃない！》","ko":"《[마인크래프트] 색맹 파티는 색맹을 위한 파티, 아쉽지만 나는 색맹이 아니야!》","es":"《[Minecraft] Color Blind Party es para daltónicos... ¡qué pena que yo no lo soy!》","fr":"《[Minecraft] Color Blind Party est fait pour les daltoniens… dommage, je ne le suis pas !》","de":"《[Minecraft] Color Blind Party ist für Farbenblinde – leider bin ich keiner!》","pt":"《[Minecraft] Color Blind Party é para daltônicos… pena que eu não sou!》","ru":"《[Minecraft] Color Blind Party — для дальтоников, а я, увы, не дальтоник!》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1yrGJ6FE59&page=1"},{"id":"12","kind":"wed-vid","title":"《[Among Us]为什么我玩正版就玩不到内鬼！！！但是还是自动赢了：）》","date":"2026-05-24 17:43:52","place":"bilibili","link":"https://www.bilibili.com/video/BV1BXGJ6QEBL/?spm_id_from=333.1387.list.card_archive.click","thumb":"pic/12.png","titles":{"zh-CN":"《[Among Us]为什么我玩正版就玩不到内鬼！！！但是还是自动赢了：）》","zh-Hant":"《[Among Us]為什麼我玩正版就玩不到內鬼！！！但是還是自動贏了：）》","en":"[Among Us] Why Can't I Get the Impostor Role in the Official Version!!! And Yet I Won Automatically :)","ja":"《[Among Us]なぜ正規版だとインポスターになれないんだ！！！でも結局自動で勝った：）》","ko":"《[Among Us] 왜 정품으로 하면 임포스터가 안 나오는 거야!!! 그래도 결국 자동으로 이겼다 :）》","es":"《[Among Us] ¡¿Por qué nunca me toca ser impostor en la versión original?! Y aun así gané automáticamente :）》","fr":"《[Among Us] Pourquoi je ne suis jamais l'imposteur sur la version officielle ?! Et pourtant j'ai gagné automatiquement :）》","de":"《[Among Us] Warum werde ich in der Originalversion nie der Impostor?! Und trotzdem automatisch gewonnen :）》","pt":"《[Among Us] Por que nunca caio como impostor na versão original?! Mas mesmo assim ganhei automaticamente :）》","ru":"《[Among Us] Почему в лицензионной версии мне никогда не выпадает роль предателя?! Но я всё равно победил автоматически :）》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1BXGJ6QEBL&page=1"},{"id":"13","kind":"wed-vid","title":"《【Among Us】我为什么当内鬼就自动赢了◔‸◔?》","date":"2026-05-23 20:24:02","place":"bilibili","link":"https://www.bilibili.com/video/BV1B2GB6BEU8/?spm_id_from=333.1387.list.card_archive.click","thumb":"pic/13.png","titles":{"zh-CN":"《【Among Us】我为什么当内鬼就自动赢了◔‸◔?》","zh-Hant":"《【Among Us】我為什麼當內鬼就自動贏了◔‸◔?》","en":"[Among Us] Why Do I Win Automatically Whenever I'm the Impostor? ◔‸◔?","ja":"《【Among Us】なぜインポスターになると自動で勝つのか◔‸◔?》","ko":"《【Among Us】왜 임포스터가 되면 자동으로 이기지? ◔‸◔?》","es":"《[Among Us] ¿Por qué gano automáticamente cuando soy el impostor? ◔‸◔?》","fr":"《[Among Us] Pourquoi je gagne automatiquement quand je suis l'imposteur ? ◔‸◔?》","de":"《[Among Us] Warum gewinne ich automatisch, wenn ich der Impostor bin? ◔‸◔?》","pt":"《[Among Us] Por que eu ganho automaticamente quando sou o impostor? ◔‸◔?》","ru":"《[Among Us] Почему, когда я предатель, я побеждаю автоматически? ◔‸◔?》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1B2GB6BEU8&page=1"},{"id":"14","kind":"wed-vid","title":"《[scratch]等待0秒也是有时间的》","date":"2026-01-03 13:34:59","place":"bilibili","link":"https://www.bilibili.com/video/BV1wXiYBXEU1/?spm_id_from=333.1387.list.card_archive.click","thumb":"pic/14.png","titles":{"zh-CN":"《[scratch]等待0秒也是有时间的》","zh-Hant":"《[scratch]等待0秒也是有時間的》","en":"[Scratch] Waiting 0 Seconds Still Takes Time","ja":"《[scratch]0秒待つにも時間がかかる》","ko":"《[scratch] 0초 기다리는 것도 시간이다》","es":"《[Scratch] Esperar 0 segundos también lleva tiempo》","fr":"《[Scratch] Attendre 0 seconde, ça prend quand même du temps》","de":"《[Scratch] Auch 0 Sekunden Warten kostet Zeit》","pt":"《[Scratch] Esperar 0 segundo também leva tempo》","ru":"《[Scratch] Подождать 0 секунд — тоже время》"},"iframe":"https://player.bilibili.com/player.html?bvid=BV1wXiYBXEU1&page=1"}]};
+(function () {
+    'use strict';
+    var LANGS = Object.keys(DATA.ui);
+    var STORE_KEY = 'creeper-lang';
+    var params = new URLSearchParams(location.search);
+    var state = { lang: '', v: '' };
+
+    function detectLang() {
+        var saved = null;
+        try { saved = localStorage.getItem(STORE_KEY); } catch (e) {}
+        if (saved && DATA.ui[saved]) return saved;
+        var nav = (navigator.language || '').toLowerCase();
+        if (nav.indexOf('zh-tw') === 0 || nav.indexOf('zh-hk') === 0 || nav.indexOf('zh-hant') === 0) return 'zh-Hant';
+        if (nav.indexOf('zh') === 0) return 'zh-CN';
+        for (var i = 0; i < LANGS.length; i++) {
+            var c = LANGS[i].toLowerCase();
+            if (nav === c || nav.indexOf(c + '-') === 0) return LANGS[i];
+        }
+        return 'zh-CN';
+    }
+
+    function readState() {
+        var p = new URLSearchParams(location.search);
+        state.lang = DATA.ui[p.get('lang')] ? p.get('lang') : (function () {
+            var d = detectLang();
+            try { localStorage.setItem(STORE_KEY, d); } catch (e) {}
+            return d;
+        })();
+        var v = p.get('v');
+        state.v = v && DATA.videos.some(function (x) { return x.id === v; }) ? v : '';
+    }
+
+    function url(lang, v) {
+        var q = '?lang=' + encodeURIComponent(lang);
+        if (v) q += '&v=' + encodeURIComponent(v);
+        return q;
+    }
+
+    function esc(s) {
+        return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function videoById(id) {
+        for (var i = 0; i < DATA.videos.length; i++) {
+            if (DATA.videos[i].id === id) return DATA.videos[i];
+        }
+        return null;
+    }
+
+    function navLinks(u) {
+        return DATA.langs.map(function (name, i) {
+            var code = LANGS[i];
+            var cur = code === state.lang ? ' aria-current="page"' : '';
+            return '<a href="' + url(code, state.v) + '" data-lang="' + code + '" hreflang="' + code +
+                   '" lang="' + DATA.ui[code].htmlLang + '"' + cur + '>' + esc(name) + '</a>';
+        }).join('');
+    }
+
+    function renderHome(u) {
+        var platforms = u.platforms.map(function (p) {
+            return '<a href="' + esc(p.href) + '"><h3>' + esc(p.text) + '</h3></a>';
+        }).join('');
+        var cta = u.cta.map(function (t) { return '<h1>' + esc(t) + '</h1>'; }).join('');
+        var cards = DATA.videos.map(function (v) {
+            var openLink = v.kind === 'vid' ? url(state.lang, v.id) : esc(v.link);
+            var watch = url(state.lang, v.id);
+            var title = v.titles[state.lang] || v.title;
+            return '<article class="video">' +
+                '<a class="video-title" href="' + openLink + '"><h1>' + esc(title) + '</h1></a>' +
+                '<h6>发布时间：' + esc(v.date) + '</h6>' +
+                '<h6>发布地点：' + esc(v.place) + '</h6>' +
+                '<a class="video-thumb" href="' + openLink + '">' +
+                '<img src="' + esc(v.thumb) + '" title="' + esc(u.watchOnline) + '" alt="' + esc(title) + '"></a>' +
+                '<article class="video"><a href="' + watch + '" data-v="' + v.id + '"><h3>' +
+                esc(u.watchOnline) + '</h3></a></article>' +
+                '</article>';
+        }).join('');
+        return '<header class="hero">' + u.hero + '</header>' +
+            '<div class="platforms">' + platforms + '</div>' +
+            '<div class="cta">' + cta + '</div>' +
+            '<div class="banners">' +
+            '<a href="' + esc(u.platforms[0].href) + '" title="' + esc(u.platforms[0].text) + '"><img src="pic/主页.png" alt="bilibili主页"></a>' +
+            '<a href="' + esc(u.platforms[1].href) + '" title="' + esc(u.platforms[1].text) + '"><img src="pic/YouTube.png" alt="YouTube主页"></a>' +
+            '<a href="' + esc(u.platforms[2].href) + '" title="' + esc(u.platforms[2].text) + '"><img src="pic/TikTok.png" alt="TikTok主页"></a>' +
+            '</div>' +
+            '<section class="page videos-section"><h1 class="section-title">' + esc(u.sectionTitle) + '</h1>' +
+            '<h3 class="section-sub">' + esc(u.sectionSub) + '</h3><div class="videos">' + cards + '</div></section>';
+    }
+
+    function renderWatch(u) {
+        var v = videoById(state.v);
+        if (!v) return renderHome(u);
+        var title = v.titles[state.lang] || v.title;
+        var body = '';
+        if (v.kind === 'vid') {
+            var btns = u.vid15Platforms.map(function (p) {
+                return '<a href="' + esc(p.href) + '" title="' + esc(p.text) + '"><h3>' + esc(p.text) + '</h3></a>';
+            }).join('');
+            body = '<div class="cta">' + u.cta.map(function (t) { return '<h1>' + esc(t) + '</h1>'; }).join('') + '</div>' +
+                '<h1 class="section-title">' + esc(u.vid15Title) + '</h1>' +
+                '<h3 class="section-sub">' + esc(u.vid15Sub) + '</h3>' +
+                '<div class="platforms">' + btns + '</div>';
+        } else {
+            body = '<header class="hero">' + u.hero + '</header>' +
+                '<h1 class="section-title">' + esc(title) + '</h1>' +
+                '<article class="video"><iframe src="' + esc(v.iframe) + '" scrolling="no" border="0" frameborder="no" ' +
+                'framespacing="0" allowfullscreen="true" width="100%" height="500" title="' + esc(title) +
+                '" loading="lazy"></iframe></article>' +
+                '<div class="cta">' + u.cta.map(function (t) { return '<h1>' + esc(t) + '</h1>'; }).join('') + '</div>';
+        }
+        return body + '<div class="cta"><a href="' + url(state.lang, '') + '" title="' + esc(u.backTitle) +
+            '"><h1>' + esc(u.backText) + '</h1></a></div><div class="spacer"></div>';
+    }
+
+    function render() {
+        var u = DATA.ui[state.lang];
+        document.documentElement.lang = u.htmlLang;
+        document.title = u.title;
+        var brand = document.getElementById('brand');
+        brand.href = url(state.lang, '');
+        brand.title = u.brandTitle;
+        document.getElementById('brandName').textContent = u.brandName;
+        var avatar = document.getElementById('avatar');
+        avatar.alt = u.avatarAlt;
+        avatar.title = u.avatarAlert;
+        avatar.onclick = function () { alert(u.avatarAlert); };
+        document.getElementById('main').innerHTML = state.v ? renderWatch(u) : renderHome(u);
+        document.getElementById('langs').innerHTML = navLinks(u);
+        document.getElementById('langs').setAttribute('aria-label', u.langNavLabel);
+        var toggle = document.querySelector('[data-theme-toggle]');
+        toggle.setAttribute('aria-label', u.themeAria);
+        toggle.title = u.themeTitle;
+        document.getElementById('themeLabel').textContent = u.themeLabel;
+    }
+
+    function go(nextLang, nextV) {
+        var target = url(nextLang, nextV);
+        try { if (location.search !== target) history.pushState(null, '', target); } catch (e) {}
+        state.lang = nextLang;
+        state.v = nextV;
+        try { localStorage.setItem(STORE_KEY, nextLang); } catch (e) {}
+        render();
+        window.scrollTo(0, 0);
+    }
+
+    document.addEventListener('click', function (e) {
+        var a = e.target.closest('a');
+        if (!a) return;
+        if (a.hasAttribute('data-lang')) {
+            e.preventDefault();
+            go(a.getAttribute('data-lang'), state.v);
+        } else if (a.hasAttribute('data-v')) {
+            e.preventDefault();
+            go(state.lang, a.getAttribute('data-v'));
+        } else if (a.id === 'brand') {
+            e.preventDefault();
+            go(state.lang, '');
+        }
+    });
+
+    window.addEventListener('popstate', function () { readState(); render(); });
+    readState();
+    render();
+})();
+</script>
+</body>
+</html>
